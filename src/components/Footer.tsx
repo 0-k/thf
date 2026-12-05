@@ -23,6 +23,7 @@ export default function Footer({ usingMockData, airQualityAvailable }: { usingMo
           <a className="text-sock underline underline-offset-2 hover:text-white" href="https://open-meteo.com" target="_blank" rel="noreferrer">Open-Meteo</a>
           <a className="text-sock underline underline-offset-2 hover:text-white" href="https://www.tempelhoferfeld.de" target="_blank" rel="noreferrer">tempelhoferfeld.de</a>
           <a className="text-sock underline underline-offset-2 hover:text-white" href="https://www.martinklein.co/">by Martin Klein</a>
+          <a className="text-sock underline underline-offset-2 hover:text-white" href="https://www.martinklein.co/privacy/">Privacy</a>
         </div>
       </div>
     </footer>
